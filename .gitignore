@@ -1,0 +1,47 @@
+# Dataset files
+dataset/
+*.xlsx
+*.xls
+*.csv
+
+# Results and outputs
+results/
+outputs/
+logs/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Model checkpoints (only keep if needed for reproduction)
+*.pth
+*.pt
+*.ckpt
+
+# Temporary files
+*.tmp
+tmp/
+temp/
